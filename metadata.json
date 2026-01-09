@@ -1,0 +1,5 @@
+{
+  "name": "EliteBet - Pro Sports Analytics & Betting",
+  "description": "A professional sports betting and analytics platform featuring real-time data from AllSportsAPI and AI-powered match predictions using Gemini.",
+  "requestFramePermissions": []
+}
